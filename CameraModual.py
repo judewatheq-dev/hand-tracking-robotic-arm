@@ -10,15 +10,15 @@ import math
 #Define arduino
 board = Arduino('COM3')
 
-#Define each finger
-thumbPin = board.digital(8)
-pointerPin = board.digital(9)
-middlePin = board.digital(10)
-ringPin = board.digital(11)
-pinkyPin = board.digital(12)
-thumbJoint = board.digital(13)
+#Define each finger (board.digital is a list, so use square brackets)
+thumbPin = board.digital[8]
+pointerPin = board.digital[9]
+middlePin = board.digital[10]
+ringPin = board.digital[11]
+pinkyPin = board.digital[12]
+thumbJoint = board.digital[13]
 
-rotationPin = board.digital(3)
+rotationPin = board.digital[3]
 
 #set pins to servo
 thumbPin.mode = SERVO
