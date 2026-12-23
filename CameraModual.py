@@ -26,7 +26,7 @@ pointerPin.mode = SERVO
 middlePin.mode = SERVO
 ringPin.mode = SERVO
 pinkyPin.mode = SERVO
-thumbJoint.mode = SERVO
+board.servo_config(13, angle=180)  # sets servo mode AND starts at 180 (mode = SERVO would send 0 first)
 rotationPin.mode = SERVO
 
 #servo should be set at zero
